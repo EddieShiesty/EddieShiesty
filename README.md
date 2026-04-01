@@ -1,16 +1,67 @@
-## Hi there 👋
+# 👋 Hi, I'm Adrian
 
-<!--
-**EddieShiesty/EddieShiesty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **IT Student at University**  
+💻 Passionate about **Web Development and Technology**  
+📸 I also enjoy **photography and creative projects**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Currently studying **Information Technology**
+- 💡 Interested in **Web Development and Software Development**
+- 🧠 Always learning new technologies and improving my coding skills
+- 🛠️ I enjoy building **web systems and practical projects**
+
+---
+
+## 🧑‍💻 Technologies & Skills
+
+💻 Languages & Tools I use:
+
+- 🌐 HTML5 – Website structure
+- 🎨 CSS3 – Styling and layout
+- ⚡ JavaScript – Interactive web features
+- 🐘 PHP – Backend development
+- 🗄️ MySQL – Database management
+
+---
+
+## 📂 Projects
+
+Here are some of the projects I have worked on:
+
+🔹 **Online Retail Store**  
+An e-commerce website with product listings and a database system.
+
+🔹 **E-Waste Management System**  
+A system for managing electronic waste collection and recycling.
+
+🔹 **Web Development Practice Projects**  
+Small projects to practice **HTML, CSS, JavaScript, and PHP**.
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced **JavaScript**
+- **Backend Development**
+- **Database Management**
+- **Cybersecurity Basics**
+
+---
+
+## 📊 GitHub
+
+⭐ I use GitHub to store my projects, track my progress, and improve my coding skills.
+
+---
+
+## 📫 Contact Me
+
+📧 Email: adriankiprop42@gmail.com 
+🌐 GitHub: https://github.com/EddieShiesty  
+
+---
+
+✨ *“Keep learning, keep building.”*
